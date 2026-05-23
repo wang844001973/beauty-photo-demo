@@ -1,0 +1,15 @@
+models/
+*.onnx
+*.pth
+*.bin
+__pycache__/
+*.pyc
+venv/
+.env
+*.egg-info/
+dist/
+build/
+.idea/
+.vscode/
+*.swp
+*.swo
